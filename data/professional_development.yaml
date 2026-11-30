@@ -1,3 +1,9 @@
+- course: "College of Agriculture and Life Science (CALS) Teacher's College"
+  main_instructor: "Dr. Grady Roberts"
+  duration: "20 hours"
+  location: "University of Florida - Gainesville, FL, US"
+  date: "Sep-Nov, 2026"
+
 - course: "Multi-Omic Integration for AI Genomic Prediction Breeding Under Different Approaches: Past, Present and Future (Short Course)"
   main_instructor: "Dr. Diego Jarquin"
   duration: "25 hours"
@@ -15,3 +21,7 @@
   duration: "5 hours"
   location: "Paris-Saclay University - Gif-sur-Yvette, France"
   date: "Sep 20, 2022"
+
+
+
+

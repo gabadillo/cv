@@ -4,3 +4,4 @@ build/*.tex
 build/*.log
 build/*.aux
 .DS_Store
+.Rhistory

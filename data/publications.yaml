@@ -196,7 +196,7 @@
   venue_detail: "Frontiers in Plant Science, 15, 1400000"
 
 - type: article
-  status: accepted
+  status: published
   first_author: true
   include_resume: 1
   authors: "Garcia-Abadillo, J., Isidro Sánchez, J., Jarquin, D., Galeano, E., & Thomas, B. R."
@@ -205,7 +205,7 @@
   venue_detail: "Frontiers in Plant Science, 17, 1845181"
 
 - type: article
-  status: accepted
+  status: published
   first_author: false
   include_resume: false
   authors: "Acharya, S. R., Garcia-Abadillo, J., Lyerly, J., Brown-Guedira, G., Jarquin, D., & Bandillo, N."
@@ -214,7 +214,7 @@
   venue_detail: "The Plant Genome"
 
 - type: article
-  status: accepted
+  status: published
   first_author: false
   include_resume: false
   authors: "Zhou, X., Garcia-Abadillo, J., Jarquin, D."
@@ -226,7 +226,7 @@
   status: accepted
   first_author: false
   include_resume: false
-  authors: "Martin Zapien-Macias, J., Garcia-Abadillo, J., Munoz, P. R., & Nunez, G. H."
+  authors: "Martin Zapien-Macias, J., Garcia-Abadillo, J., Jarquin, D., Munoz, P. R., & Nunez, G. H."
   year: 2026
   title: "Agronomic Strategies to Improve Canopy Light Interception and Fruit Ripening Concentration in Southern Highbush Blueberry in North-Central Florida"
   venue_detail: "International Journal of Fruit Science"
